@@ -123,18 +123,18 @@
 
 | | Model | 방법 | 무엇을 했나 |
 |---|---|---|---|
-| 그림 | [HunyuanImage 3.0](https://arxiv.org/abs/2509.23951) | DPO, MixGRPO, SRPO | 차례로 이어 썼다 |
-| 그림 | [LongCat-Image](https://arxiv.org/abs/2512.07584) | DPO, GRPO, MPO | DPO로 크게 고친 뒤 GRPO나 MPO로 다듬었다 |
-| 그림 | [DeepGen 1.0](https://arxiv.org/abs/2602.12205) | MR-GRPO | 점수마다 따로 A를 셈해 더했다 |
-| 영상 | [Step-Video-T2V](https://arxiv.org/abs/2502.10248) | DPO | 사람이 고른 짝으로 뭉개짐을 줄이고 화질을 올렸다 |
-| 영상 | [Seedance 1.0](https://arxiv.org/abs/2506.09113) | 점수의 기울기 | reward model 셋의 점수를 한꺼번에 올렸다. 글을 풀어 쓰는 LLM은 DPO |
-| 영상 | [LongCat-Video](https://arxiv.org/abs/2510.22200) | GRPO | 여러 점수를 함께 썼다 |
-| 영상 | [HunyuanVideo 1.5](https://arxiv.org/abs/2511.18870) | DPO, MixGRPO 방식의 online RL | 글에서 만드는 것은 DPO 뒤에 online, 그림에서 만드는 것은 online |
-| 소리 | [CosyVoice 3](https://arxiv.org/abs/2505.17589) | DiffRO | 받아쓰기와 감정을 맞히는 model의 기울기 |
-| 소리 | [GLM-TTS](https://arxiv.org/abs/2512.14291) | GRPO | CER, 닮음, 감정, 웃음의 점수 |
-| 소리 | [Fish Audio S2](https://arxiv.org/abs/2603.08823) | GRPO | 뜻, 소리의 질, 닮음을 함께 매겼다 |
-| 음악 | [LeVo](https://arxiv.org/abs/2506.07520) | 여러 선호의 DPO | 가사, 글과의 맞음, 음악다움의 짝을 따로 모았다 |
-| 음악 | [DiffRhythm 2](https://arxiv.org/abs/2510.22950) | cross-pair DPO | 여러 선호를 model 하나로 함께 배웠다 |
+| 그⁠림 | [HunyuanImage 3.0](https://arxiv.org/abs/2509.23951) | DPO, MixGRPO, SRPO | 차례로 이어 썼다 |
+| 그⁠림 | [LongCat-Image](https://arxiv.org/abs/2512.07584) | DPO, GRPO, MPO | DPO로 크게 고친 뒤 GRPO나 MPO로 다듬었다 |
+| 그⁠림 | [DeepGen 1.0](https://arxiv.org/abs/2602.12205) | MR-GRPO | 점수마다 따로 A를 셈해 더했다 |
+| 영⁠상 | [Step-Video-T2V](https://arxiv.org/abs/2502.10248) | DPO | 사람이 고른 짝으로 뭉개짐을 줄이고 화질을 올렸다 |
+| 영⁠상 | [Seedance 1.0](https://arxiv.org/abs/2506.09113) | 점수의 기울기 | reward model 셋의 점수를 한꺼번에 올렸다. 글을 풀어 쓰는 LLM은 DPO |
+| 영⁠상 | [LongCat-Video](https://arxiv.org/abs/2510.22200) | GRPO | 여러 점수를 함께 썼다 |
+| 영⁠상 | [HunyuanVideo 1.5](https://arxiv.org/abs/2511.18870) | DPO, MixGRPO 방식의 online RL | 글에서 만드는 것은 DPO 뒤에 online, 그림에서 만드는 것은 online |
+| 소⁠리 | [CosyVoice 3](https://arxiv.org/abs/2505.17589) | DiffRO | 받아쓰기와 감정을 맞히는 model의 기울기 |
+| 소⁠리 | [GLM-TTS](https://arxiv.org/abs/2512.14291) | GRPO | CER, 닮음, 감정, 웃음의 점수 |
+| 소⁠리 | [Fish Audio S2](https://arxiv.org/abs/2603.08823) | GRPO | 뜻, 소리의 질, 닮음을 함께 매겼다 |
+| 음⁠악 | [LeVo](https://arxiv.org/abs/2506.07520) | 여러 선호의 DPO | 가사, 글과의 맞음, 음악다움의 짝을 따로 모았다 |
+| 음⁠악 | [DiffRhythm 2](https://arxiv.org/abs/2510.22950) | cross-pair DPO | 여러 선호를 model 하나로 함께 배웠다 |
 
 ## 동영상
 
